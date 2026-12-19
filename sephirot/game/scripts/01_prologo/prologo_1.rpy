@@ -13,7 +13,7 @@ label prologo_part_1:
     "Vejo algumas pessoas pela janela."
     "Pessoas que levantam da cama de manhã, algumas andam de terno para o escritorio, outras dirigem seus carros."
     "..."
-    "Estranho que, mesmo vivendo no mesmo distrito desde a infancia, a Metropole parece tão vazia recentemente..."
+    "Estranho que, mesmo vivendo no mesmo distrito desde a infância, a Metropole parece tão vazia recentemente..."
     "Talvez seja só uma impressão momentanea. Algo que eu deveria ignorar."
     "É tudo sempre tão monotono por aqui. Sempre foi."
     "*Tomo mais um gole*"
@@ -58,55 +58,63 @@ label prologo_part_1:
     "Enquanto penso sobre precisar sair um pouco de casa, visto uma blusa de frio para lidar com o frio outono das ruas."
     "Verifico se estou carregando minha bolsa, chaves de casa e carteira, para então sair do meu prédio."
 
+    "As ruas estão bem silenciosas nessa tarde."
+    "Alguns posteres de pessoas desaparecidas voam ao meu lado. Tento não pensar muito sobre."
+    "Mas folhas do outono sobre as calçadas... O ambiente urbano sendo preenchido pelo laranja do sol no horizonte."
+    "Sinto um vazio, um diferente de quando eu observava a estrada pela janela."
+    "É como se eu me tornasse parte da pintura, ao invés de uma observadora no museu."
+    "Talvez a monotonia da tarde não seja tão ruim."
+    "Vejo na esquina um lugar familiar. Decido entrar."
+
     scene bg bar
 
-# talvez apresentar mais monologos internos da personagem? ou talvez refatorar a cena do bar toda
+    "Venho a este bar com uma certa frequência nos ultimos dias."
+    "Gabriel, está limpando alguns copos, e o local está com poucos clientes hoje."
+    "A atmosfera, que deveria estar presente, de pessoas adultas jogando cartas e dançando ao som da música se foi."
+    "Ao passe de lembrar do passado, venho até esse local pra poder esquecer do mesmo."
+    "Sei que meu vicio na bebida é pessimo, nem imagino oque a senhora Irene iria pensar de mim, tomando do mesmo veneno que o marido dela."
+    "Mas... é a forma que eu encontrei para lidar com tudo."
+    "Enquanto devaneio nos pensamentos, meu amigo parece me notar entrando no estabelecimento, e me sauda educadamente."
 
-    "Eliane sai de casa"
-    ep "Não acredito que eu to entrado em um bar"
-    ep "Realmente me tornei o fundo do poço da minha familia..."
-    ep "Será que eu deveria voltar pra casa?"
-    ep "Não, eu cheguei até aqui, eu não vou voltar"
-    "Bartender" "Boa tarde senhorita, qual vai ser a de hoje?"
-    e "O-o-oi, ééé... A mais f-forte que tiver... Eu acho..."
-    "Bartender" "Hah, tem certeza jovem? Seu figado aguenta?"
-
-# talvez eu esteja apresentando muito opnião minha sobre alcool, o texto se tornou muito sobre mim e não sobre Eliane
-# É uma visão idealizada da realidade, esse dialogo não é tão natural
-# uma pessoa não falaria nesse tom exagerado, alguém que principalmente não é acostumada em entrar em um bar
-    e "Eu não tenho mais nada senhor, eu perdi tudo que tinha, eu preciso ficar bebada!!!"
-
-# Essa cobrança de preço seria tão caricata assim?
-    "Bartender" "Ei ei, se calma okay? O cliente tem sempre razão como dizem, mas só é verdade se conseguir pagar R$150"
-    e "Puta merda... eu só tenho R$19..."
-    "Bartender" "Bom... a bebida mais barata sai por R$20..."
-
-# talvez tenha se tornado muito eu e pouco Eliane, ou talvez essa estranheza venha porque a personagem não foi muito bem definida
-    e "A porra do universo ta querendo me fuder hoje? Eu não consigo nem comprar alcool nessa merda?"
-
-    "Bartender" "Ei, relaxa, você pode pagar depois"
-    e "Por favor senhor, me da esse alcool, qualquer coisa"
-    "Bartender" "Fica tranquila, já já sua bebida ta na mesa"
-
-# isso seria um pensamento que Eliane teria de verdade?
-    ep "Que saco, que será vai ser daqui pra frente?\nVou ir pra rua pedir esmola pra beber mais um gole de alcool?"
-
-    "Bartender" "Aqui, senhora"
+    gab_bar "Boa tarde moça, qual vai ser a de hoje?"
+    e "Oi Gabi, tudo bem? Vou querer um whisky."
+    gab_bar "Opa, eu to ôtimo! Mas tem certeza sobre o whisky? Seu figado aguenta?"
+    e "Não precisa se preocupar."
+    gab_bar "*Suspira* Vamos, o que anda acontecendo?"
+    e "Eu... não quero falar sobre isso."
+    gab_bar "Ela tocou no assunto não foi?"
+    e "Hah, se ela conseguisse pensar antes de falar nem por um segundo..."
+    e "Sei que ela não faz isso por mal, mas ainda sim... Quero beber pra poder esquecer sobre isso."
+    gab_bar "Bom, o cliente tem sempre razão. Mas você precisa pagar."
+    e "...Coloca na minha conta..."
+    gab_bar "*Suspiro* Me doí te ver assim."
+    "Depois que Gabriel diz isso ele se vira pra pegar uma garrafa de whisky que estava em uma prateleira."
+    e "Sabe... Me questiono o que vai ser daqui pra frente na minha vida."
+    gab_bar "Porque diz isso?"
+    e "É só... Eu sinto como se eu tivesse pedindo esmola pra todo mundo a minha volta. Me sinto inútil, sem proposito."
+    "Gabriel coloca meu copo de whisky na mesa."
+    gab_bar "Aconteceu bastante coisa na sua vida recentemente, é normal tudo mudar. Principalmente coisas que você não tem controle."
+    e "Mas será que essa vai ser a minha nova rotina? Lembrar do passado e nunca caminhar pra um futuro que minha mãe possa se orgulhar de mim?"
     e "*gole gole*"
-    e "Ahh... me sinto tão melhor..."
-    "Bartender" "Ajudou?"
+    e "*Suspiro*"
+    "..."
+    gab_bar "Ajudou?"
     e "Um pouco eu acho..."
-
-# Esse dialogo é tão do nada, ela realmente diria isso? Ela realmente comentaria sobre o futuro, dando um gancho tão conveniente assim?
-    e "Urgh... Se eu pudesse ver o quão merda como vai ser meu futuro... Assim pelo menos eu ficaria menos decepcionada comigo mesma e culparia o destino"
-
-    "Bartender" "Olha, senhorita, já que você colocou suas bebida na sua conta, com os 19 que você tem ai na carteira você pode ir numa cartomante"
-    e "O que? Eu posso?"
-    "Bartender" "Sim, tem uma moça que atende ali na outra rua sabe? Ai o preço dela é 19 reais por consulta"
-    e "Exatamente 19 reias?"
-    "Bartender" "Hah, doidera né? Talvez você esteja num dia de sorte, bom, acho que ela vai saber falar melhor do que eu, hah"
-    e "Oh céus, muito obrigada moço"
-    "Bartender" "Hah, eu que agradeço."
+    gab_bar "Que bom."
+    e "Sabe Gabi, se eu pudesse ver o quão merda como vai ser meu futuro daqui pra frente..."
+    gab_bar "Não acho que seu futuro vá ser tão ruim assim, tudo tem seus altos e baixos."
+    gab_bar "Oh, já que a gente ta falando em ver o futuro. Você acredita em tiragem de tarô?"
+    e "Que aleatorio, hah, você acredita?"
+    gab_bar "Bom, eu nunca fui pra dizer algo, mas alguns clientes vêm falado sobre uma cartomante nova que faz consultas aqui perto, talvez você possa ir lá."
+    gab_bar "Mesmo se não for real, geralmente os clientes que fofocam aqui no bar dizem que recebem mensagens boas, e tu ta precisando de boas mensagens!"
+    e "Hah, já não tenho mais nada ao que me agarrar mesmo, aonde fica?"
+    gab_bar "Umas ruas a cima daqui, virando a esquerda. É bem facíl de identificar qual é o lugar, já que tem uma placa."
+    e "Hmm, só tenho medo do preço desse tipo de lugar... Espero que não seja caro."
+    gab_bar "Pelo o que eu ouvi a primeira consulta é gratuita."
+    e "Oh, sério? Nossa, mas que estranho, como ela sequer se manteria assim? não teria gente que só iria ter uma consulta e nunca mais iria?"
+    gab_bar "Hah, disso eu já não sei, suponho que os clientes sejam fiéis e que o serviço dela é bom ou algo do tipo, realmente o que eu escuto é só fofoca."
+    e "Talvez eu pudesse "
+    gab_bar "Tranquilo, se cuida Eli."
 
     scene bg tenda
 
