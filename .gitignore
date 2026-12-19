@@ -1,0 +1,32 @@
+# Directories that Ren'Py changes files in.
+/sephirot/game/saves/
+/sephirot/game/cache/
+
+# Compiled script files.
+/sephirot/game/**/*.rpyc
+/sephirot/game/**/*.rpymc
+
+# Files Ren'Py can generate.
+/sephirot/game/**/*.bak
+/sephirot/game/**/*.new
+/sephirot/game/**/*.old
+
+# Error, log, and output files.
+/sephirot/errors.txt
+/sephirot/files.txt
+/sephirot/image_cache.txt
+/sephirot/log.txt
+/sephirot/save_dump.txt
+/sephirot/traceback.txt
+
+# Launcher-generated files.
+/sephirot/dialogue.tab
+/sephirot/dialogue.txt
+/sephirot/strings.json
+
+# Keystore files used for signing Android apps.
+/sephirot/*.keystore
+
+# Builds e backups compactados
+/*.zip
+/build/

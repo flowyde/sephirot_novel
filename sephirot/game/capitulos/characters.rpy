@@ -1,0 +1,5 @@
+define e = Character("Eliane")
+define ep = Character("Eliane", what_italic=True, what_color="#9db4c0")
+define r = Character("Rafaela")
+define b = Character("Bruna")
+define d = Character("Diana")
