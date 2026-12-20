@@ -1,86 +1,53 @@
 label prologo_part_2:
     scene bg galpao
 
-# Porque essa interação sequer acontece? ela não poderia acontecer dentro da construção? permitiria que a cena do carro se aprofundasse melhor no que fosse necessario
-# E tornaria a cena do corredor util pra introduzir a bruna de verdade
-
-    "Eliane e Rafaela descem do carro e se deparam com a fachada de um edificio velho rodeado por galpões cinzentos"
+    "Desço do carro junto com Rafaela e me deparo com a fachada de um edificio velho rodeado por galpões cinzentos."
     "O concreto do prédio está marcado pela chuva e os galpões apresentam uma ferrugem que parece estar presente há anos."
-    "Qualquer morador da metropole concluiria que o edificio está abandonado. Se não fosse é claro pela figura de uma mulher alta e forte encostada na porta do prédio."
-    "A mulher, que estava prestes subir na própria moto, veste um uniforme do mesmo corte que Rafaela, tem pele cor de bronze e possui um sorriso enorme no rosto ao ver suas colegas de trabalho."
+    "Qualquer morador da metropole concluiria que o edificio está abandonado. Mas parece que aqui é a morada de diversos agentes secretos do S.T.M."
 
-    "???" "Essa daí é a possuida? Vai levar ela pro abate?"
-    e "ABATE?"
-    r "Urgh, não, eu não vou levar ela pro abate, a gente nem tem esse procedimento na empresa"
-    b "Hah, eu tô só querendo assustar a novata, mas e ai? Decidiu entrar pro time é? Meu nome é Bruna, e o seu? Novata."
-    e "Ah, hah, Ufa... É Eliane... Eu entrei pro time, ou algo assim... Era isso ou eu tomava um tiro na cabeça..."
-    b "Pff, mas você ja perdeu a cabeça naquele ritual! Perder duas vezes não faria mal, Hah!"
-    e "Ser sequestrada foi assustador... Como vocês sequer me acharam?"
-    b "Sabe, tava tendo relatos de desaparecimentos na região, nossa investigação chegou a conclusão de que esse casos tinham envolvimento ocultista"
-    b "A Rafa teve que ficar o mês todo de ronda pra ver se os malucos iam fazer alguma parada, e acabou que agora você ta aqui!"
-    r "Foi um saco..."
-    b "Bom, galera, tô indo nessa já que bati meu ponto"
-    e "Você vai embora? Achei que você ia com a gente"
-    r "Ela é de outro departamento"
-    b "Hah, poisé novata, não é todo dia que se pode ver o rostinho lindo de uma S.C.B."
-    r "Ainda bem."
-    b "Aí novata, a Rafa pode ser meio rabugenta as vezes, mas ela e o resto do pessoal do S.R.O. tem um coração grande, viu? Se cuidem! Boa sorte com a Diretora!"
-    e "Obrigada"
-    r "Se cuida"
-    "Bruna parte dali fazendo um sinal de paz com os dedos, restando apenas Rafaela e Eliane na frente da construção."
-    r "Vamos, você tem que assinar uma papelada"
-    
-    jump prologo_part_2_elevador
-
-label prologo_part_2_elevador:
     scene bg elevador
 
-    "Ambas entram no prédio, seguindo por um elevador que desce até o fundo da construção."
-    "O elevador desce rangendo para o subsolo, onde fica a verdadeira localização do Setor de Resposta ao Ocultismo"
-    e "Quem é a Diretora?"
-    r "Nossa chefe, Diana, é a Diretora Executiva da S.T.M. A velha ta no cargo fazem 20 anos desde que o pai dela morreu. Antes ela trabalhava no Setor de Contenção."
-    r "Ela ta aqui no departamento só pra te ver."
-    e "Caramba eu... nem sei o que dizer..."
-    e "Acho que tenho muitas siglas novas pra aprender dessa empresa, pensava que vocês só cuidavam do saneamento aqui do distrito"
-    e "E eu achava que isso de ocultismo era só coisa de maluco que eles falavam na internet, isso é frequente o suficiente pra vocês terem um prédio cheio de gente pra isso?"
-    r "A gente também faz saneamento básico. Mas é só trabalho de fachada, e a gente apaga a memória das pessoas que fica sabendo dos detalhes mais fundos."
-    r "Inclusive sua memória seria apagada se a gente descobrisse que você entrou em contato com ocultismo pela internet"
-    e "O que? Mas eu não tinha envolvimento com essa gente! Eu só via uns posts daquelas paginas de fofoca e fake news"
-    r "Hm, é bom sempre garantir."
+    "Entro no prédio junto a ela, seguindo por um elevador que desce rangendo até o fundo da construção."
+    "..."
     "*Som de elevador*"
-    "O elevador chega no unico andar do edificio, o Setor de Resposta ao Ocultismo aguarda Eliane e Rafaela para uma reunião com a Diretora Executiva."
     r "Já era hora."
-
-    jump prologo_part_2_stm
-
-label prologo_part_2_stm:
-    "DEMO"
 
     scene bg corredor
 
-    "As portas de ferro do elevador se abrem, revelando um corredor longo ornamentado com madeira de qualidade, constrastando com o cenário acabado da fachada do edificio"
-    "É possivel ver diversos agentes da S.T.M. trajados com roupas comuns de escritorio, e com ferramentas especialidas para o combate ao ocultismo"
+    "As portas de ferro do elevador se abrem, revelando um corredor longo ornamentado com madeira de qualidade, contrastando com o cenário acabado da fachada do edificio."
+    "É possivel ver diversos agentes da S.T.M. trajados com roupas comuns de escritorio, e com ferramentas especializadas para o combate ao ocultismo."
 
     e "Esse lugar parece... um escritorio comum? Bem parecido com o meu antigo emprego..."
+    "Só que além do cheiro de café, tem... cheiro de cloro?"
 
-# PRIORIDADE: Talvez essa interação com esse agente em especifico não precise acontecer, sinto que ela atrapalha mais do que ajuda
-    ep "Só que além do cheiro de café, tem... cheiro de cloro?"
+    "???" "Eaí Rafa! Essa daí é a possuida? Vai levar ela pro abate?"
 
-    "Um jovem agente carregando uma caixa com fitas de contenção amarela passa ao lado de Eilen e Rafaela"
-    "O rapaz está sujo com sangue, mas aparenta ser sangue que ele estava realizando uma limpesa"
-
-# aqui tem que acontecer uma interação entre o rapaz e a rafaela
-# elas precisam terminar a interação e continuar andando até a porta da sala de reuniões
-    "Agente" ""
-
-
-# rafaela vai dar conselhos sobre como interagir com a chefe, eilen vai ficar nervosa mas vai entender
-# ambas vão entrar na sala de reunião
-
-
-    jump prologo_part_2_stm_reuniao
-
-label prologo_part_2_stm_reuniao:
+    "Uma mulher alta e forte se aproxima de mim, veste uma máscara de gás e um uniforme todo de couro."
+    r "Urgh, não, eu não vou levar ela pro abate."
+    b "Tô só querendo assustar a novata, mas e ai? Decidiu entrar pro time é? Meu nome é Bruna, e o seu? Novata."
+    "Ela tira a máscara e a segura na cintura."
+    e "Ah, é Eliane... Eu entrei pro time, ou algo assim..."
+    b "Haha, aí, a diretora ta na sala de reuniões querendo falar com vocês duas."
+    e "É por causa de mim?"
+    r "Exatamente."
+    b "Ta se sentindo especial novata? A Diretora Executiva geralmente ta sempre ocupada, ela abriu espaço na agenda só pra te ver!"
+    e "Isso me deixa um pouco nervosa."
+    "Tenho um pequeno susto quando Bruna da alguns tapas em minhas costas. Consigo ver um crachá em seu pescoço."
+    "\"S.T.M. - Saneamento e Triagem Metropolitana\". \"Bruna Parvati Hadid\". \"Setor de Contenção e Bloqueio.\""
+    b "Ei fica tranquila, quando você conhecer melhor a Diana vai descobrir que o coração de quarentona dela é bem doce, haha!"
+    e "E-eu espero que sim."
+    b "Que sorte ver você aqui Rafa, não é todo dia que se pode ver meu rostinho lindo de S.C.B."
+    r "Ainda bem."
+    b "Vai enfiar ela em qual setor?"
+    r "Com a gente no S.R.O. Ela tem o perfil."
+    "Eu tenho o perfil?"
+    b "Vishe! No Setor de Resposta? Boa sorte novata, esse pessoal é tudo rabugento!"
+    "Rafaela revira os olhos e suspira."
+    b "Hah, to brincando, a Rafa pode ser meio rabugenta as vezes, mas ela e o resto do pessoal do S.R.O. tem um coração grande, viu? Se cuidem! Boa sorte com a Diretora!"
+    r "Se cuida."
+    "Bruna parte dali fazendo um sinal de paz com os dedos, restando apenas eu e Rafaela no corredor."
+    "Segundos atrás eu diria que o cheiro de Bruna me assusta, mas ao mesmo tempo não poderia adivinhar que ela é tão carismática."
+    r "Vamos, você tem que assinar uma papelada."
 
     scene bg reuniao
 
