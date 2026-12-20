@@ -1,13 +1,5 @@
 label prologo_part_1:
 
-# preciso fazer essa cena durar mais tempo de maneira organica, apresentar mais sobre a personagem
-# essa parte precisa que a personagem defina mais quem ela é
-# fazer o leitor pegar familiaridade com a personagem e o ambiente que ela se encontra
-# talvez fazer uma parte antes desse quarto que introduza melhor o conceito principal da historia
-# Zato faz isso exibindo um pensamento da personagem principal ao universo, exibindo o tema principal da historia
-# Coffe talk faz isso exibindo o leitor a cidade onde se passa
-# Talvez posso tentar aprender com os capitulos iniciais de limbus company também?V
-
     scene bg room
 
     "Vejo algumas pessoas pela janela."
@@ -200,7 +192,7 @@ label prologo_part_1:
     "Todos os ocultistas presentes na sala parecem se virar para uma sombra que está atrás de mim."
     "Parece ser o Líder dos Ocultistas, ele fala com uma voz grossa que impõe autoridade."
     "Líder Ocultista" "Os preparativos."
-    "Ocultista B" "O circulo, a escolhida e as esferas estão reúnidas."
+    "Ocultista B" "O circulo, a escolhida e as esferas estão reunidas."
     "Líder Ocultista" "Ótimo. Começaremos o despertar."
     "Posso sentir o desespero em minha pele. Meu corpo transborda de suor."
     "Gritar não me tiraria dessa situação. Meu corpo me mataria de hemorragia se eu o fizesse."
@@ -209,9 +201,14 @@ label prologo_part_1:
     "Começam a recitar palavras em uma lingua desconhecida."
     "EXPERGISCERE MENTEM CONSCIENTEM, O PRIMA LAPSUS. EXPERGISCERE MENTEM CONSCIENTEM, O PRIMA LAPSUS. EXPERGISCERE MENTEM CONSCIENTEM, O PRIMA LAPSUS."
     "Ao repetir dessa frase que não compreendo, perco minha visão, e minha mente decai."
-    
-    # Precisa haver descrição de como Eliane tem sua gnose
-    # A visão de Eliane é interrompida pelo barulho
+
+    "Sou guiada até um lugar que nunca vi antes."
+    "Um campo verde, com somente uma arvore em um morro."
+    "Lá, encontro uma figura com sete asas em suas costas."
+    "A figura olha para mim, e toca em minha testa."
+    "\[OCULTO\]\n\[OCULTO\]\n\[OCULTO\]"
+    "Eu vejo um segredo que foi oculto para mim. Uma verdade que ninguém imaginaria."
+    "Recupero os meus sentidos, e escuto um barulho estrondoso."
 
     "A porta do galpão é arrombada por uma mulher engravatada, segurando uma pistola entre suas luvas de couro."
     "Vejo por uma ultima vez o olhar de desespero dos cultistas que me rodeiam, como se vissem um demônio."
@@ -237,12 +234,14 @@ label prologo_part_1:
 
     scene bg car
 
-    "Ela me oferece água e alguns remedios para ajudar com minha tosse."
-    "Um longo silencio de propagou no ambiente. Mas já consigo falar um pouco."
-    e "Eu... to traumatizada."
-    r "É, sua primeira vez entrando em contato com ocultismo foi bem ferrado, não daria pra gente apagar sua mente."
-    e "O que? Apgar minha mente?"
-    r "Quando um civil entra em contato com o ocultismo como vitima, nós apagamos a mente dele. É mais viavel do que matar."
+    "O ambiente fica em um longo silêncio."
+    "Rafaela me oferece água e alguns remédios para ajudar com minha tosse."
+    "Seguro o copo enquanto estou trêmula pensando em tudo que aconteceu. No sangue que vi."
+    r "Sua primeira vez entrando em contato com ocultismo foi bem ferrado."
+    e "Eu queria que nunca tivesse acontecido."
+    r "Não daria pra gente apagar sua mente."
+    e "O que? Apagar minha mente?"
+    r "Quando um civil entra em contato com o ocultismo como vítima, nós apagamos a mente dele. É mais viável do que matar."
     e "... Nossa..."
     e "..."
     r "Já que consegue falar, me diz teu nome."
@@ -257,7 +256,7 @@ label prologo_part_1:
     "...\n...\n..."
     e "O que exatamente eu preciso fazer nesse contrato? Eu nunca tinha ouvido falar de um mandamento da Metropole sobre isso."
     r "É uma papelada do caralho, mas depende do nível de contato que um cívil tem com ocultismo."
-    r "Você foi afetada por um ritual, e nesse nível você pode assinar um contrato pra se tornar agente em qualquer fundação de combata o ocultismo."
+    r "Você foi afetada por um ritual, e nesse nível você pode assinar um contrato pra se tornar agente em qualquer fundação que combate o ocultismo."
     e "O que acontece se eu não aceitar?"
     r "Você se torna uma ocultista."
     e "Oh..."
@@ -269,9 +268,9 @@ label prologo_part_1:
     "O que sequer significavam aquelas coisas que aquela cartomante ocultista me disse? Esse é o caminho de dor e sofrimento que eu vou seguir?"
     "Mas que merda... Urgh, se acalma Eliane, você precisa ficar calma. Isso. Preciso ter pensamentos otimistas."
     "Tudo tem altos e baixos não é? \"Sempre existe um futuro na Metropole\". É. Não surta."
-    e "Obrigada por ter me salvado"
+    e "Obrigada por ter me salvado."
     r "Eu não te salvei. Eu só fiz meu trabalho."
-    e "Mas eu to viva por causa de você"
+    e "Mas eu to viva por causa de você."
     r "Não- Urgh... Por enquanto."
     "Será que eu falei algo de errado?"
     "...\n...\n..."
