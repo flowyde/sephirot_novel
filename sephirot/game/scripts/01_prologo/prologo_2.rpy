@@ -46,21 +46,32 @@ label prologo_part_2:
     b "Hah, to brincando, a Rafa pode ser meio rabugenta as vezes, mas ela e o resto do pessoal do S.R.O. tem um coração grande, viu? Se cuidem! Boa sorte com a Diretora!"
     r "Se cuida."
     "Bruna parte dali fazendo um sinal de paz com os dedos, restando apenas eu e Rafaela no corredor."
-    "Segundos atrás eu diria que o cheiro de Bruna me assusta, mas ao mesmo tempo não poderia adivinhar que ela é tão carismática."
+    "Segundos atrás eu diria que o cheiro de cloro de Bruna me assusta, mas ao mesmo tempo não poderia adivinhar que ela é tão carismática."
     r "Vamos, você tem que assinar uma papelada."
 
+    "Rafaela me orienta até a sala de reuniões. O medo que sinto é perceptivel ao ver que minhas mãos estão tremulas."
+    "Reuniões com chefes nunca foram meu forte, mas talvez dessa vez eu fique mais otimista, afinal, eu tecnicamente já estou contratada."
+    "O pensamento um pouco otimista me conforta em meio a ansiedade."
+    
     scene bg reuniao
 
-# descrição sobre a sala, e o fato da diana estar nela
-# descrição da diana
-# fala encerrando a descrição dela e descrevendo que ela vai interagir com a eilen agora
+    "Vejo uma sala enorme. A mesa ocupa bastante espaço para as dez cadeiras que a circulam."
+    "Diversos papeis sobre a mesa estão sendo analisadas por uma mulher na casa dos quarenta anos de idade, de terno, segurando uma chicará de café."
+    r "Boa noite. Voronova."
+    d "Boa noite. Sakuha."
+    
+    "A voz dela é serena mas rustica, com bastante sotaque."
 
-    d "Eliane. Correto?"
-    e "Sim, esse é o meu nome, o seu é Diana?"
-    d "Certo. Sei que tem uma certa introdução basica a nossa empresa e este setor."
+    d "Eliane Hebert. Correto?"
+    e "Oh, você já sabe meu nome?"
+    "Entre os documentos sobre a mesa vejo... Fotos minhas? Parece que são varios documentos sobre minha vida, é dificil de ver à distância."
+
+    d "Temos dados de todo civil desse distrito. Me chamo Diana Voronova. Me chame pelo sobrenome."
+    d "Parece que você quebrou um dos mandamentos da Metropole."
+
+    # daqui pra baixo precisa de refatoramento
+
     e "Mais ou menos, eu tipo, achava que a S.T.M. no geral trabalhava só com saneamento, daí descubro que também trabalham contra ocultistas, eu nem sabia que ocultistas existiam de verdade"
-    d "Entendo. Você tem muito a aprender."
-    e "E tipo, eu até preciso de emprego, mas é meio estranho que isso seja de maneira forçada"
     d "Você sabe do crime que cometeu?"
     e "Crime? Mas eu que fui vitima de um sequestro! Que crime eu cometi???"
     d "Entrar em contato e ser exposta ao ocultismo é considerado crime contra a metropole."

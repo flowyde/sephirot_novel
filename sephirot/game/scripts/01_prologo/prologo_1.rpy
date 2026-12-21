@@ -45,7 +45,7 @@ label prologo_part_1:
     e "Obrigada."
     "Enquanto fecho minha porta, ela se afasta da minha porta para bater na porta do meu vizinho."
     "Eu suspiro enquanto penso em minha mãe."
-    "Sinto falta dela. Mesmo que não tenha a conhecido muito bem..."
+    "Sinto falta dela..."
     "..."
     "*Tomo mais-* Oh, parece que acabou. *Suspira*"
     "Enquanto penso sobre precisar sair um pouco de casa, visto uma blusa de frio para lidar com o frio outono das ruas."
